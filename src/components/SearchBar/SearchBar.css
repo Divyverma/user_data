@@ -1,0 +1,14 @@
+.searchbar{
+    width: 90%;
+    margin-bottom: 16px;
+}
+
+.searchbar-input{
+    width: 100%;
+    padding: 12px 14px;
+    background-color: #1F1F1F;
+    outline: none;
+    border: none;
+    font-size: 15px;
+    color: #fff;
+}
